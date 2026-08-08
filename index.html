@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Acceso institucional a BIOCODE Attendance">
+  <title>Acceso | BIOCODE Attendance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <main class="login-page">
+    <section class="login-layout" aria-label="Acceso a BIOCODE Attendance">
+      <div class="login-intro">
+        <a class="login-brand" href="index.html" aria-label="BIOCODE Attendance">
+          <span class="login-brand-mark">BC</span>
+          <span><strong>BIOCODE</strong><small>Attendance</small></span>
+        </a>
+        <div class="login-intro-copy">
+          <small>Plataforma institucional</small>
+          <h1>Control inteligente de asistencia.</h1>
+          <p>Una experiencia unificada para estudiantes, docentes y equipos que gestionan la vida escolar.</p>
+        </div>
+        <div class="login-security"><b>⌁</b><span>Acceso protegido institucionalmente</span></div>
+      </div>
+      <div class="login-panel">
+        <span class="eyebrow">BIOCODE ATTENDANCE</span>
+        <h2>Inicia sesión</h2>
+        <p>Utiliza tu cuenta institucional para entrar a tu espacio BIOCODE.</p>
+        <button id="googleLoginBtn" class="google-btn" type="button"><span class="google-icon" aria-hidden="true">G</span>Continuar con Google</button>
+        <p class="login-hint">No solicitamos contraseñas. Google protege tu acceso.</p>
+        <div class="login-divider"><span>o acceso institucional</span></div>
+        <form id="passwordLoginForm" class="password-login-form">
+          <label>Correo institucional<input required type="email" name="email" placeholder="usuario@institucion.edu"></label>
+          <label>Contraseña<div class="password-field"><input required type="password" name="password" placeholder="Tu contraseña"><button type="button" data-toggle-password aria-label="Mostrar contraseña">Ver</button></div></label>
+          <button class="btn btn-primary" type="submit">Iniciar sesión</button>
+        </form>
+        <div class="login-status"><i></i><span data-system-status>Modo demostración</span></div>
+        <button class="login-demo" type="button" data-demo-login>Ver estado de demostración</button>
+        <p class="login-legal">El rol y el acceso se determinarán desde el perfil institucional en Supabase. La interfaz no reemplaza las políticas de seguridad del backend.</p>
+      </div>
+    </section>
+  </main>
+  <!--
+    Configuración de despliegue, antes de script.js:
+    window.__BIOCODE_CONFIG__ = {
+      supabasePublishableKey: 'sb_publishable_...',
+      institutionalDomain: 'institucion.edu'
+    };
+    Nunca usar aquí una secret/service_role key.
+  -->
+  <!-- SDK oficial: se activa cuando se inyecte la Publishable Key pública de Supabase. -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="script.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
